@@ -1,0 +1,7 @@
+Título: Military FREE - Low Poly 3D Models Pack
+Autor: ithappy
+URL: https://assetstore.unity.com/packages/3d/environments/military-free-low-poly-3d-models-pack-260358
+Licencia: Standard Unity Asset Store EULA (gratuito, no es CC0)
+Versión instalada: 2.2
+Fecha de acceso: 03-12-2026
+Adaptaciones: importado completo; se omitió la dependencia Post Processing 3.5.4
