@@ -5,3 +5,11 @@ Licencia: Standard Unity Asset Store EULA (gratuito, no es CC0)
 Versión instalada: 2.2
 Fecha de acceso: 03-12-2026
 Adaptaciones: importado completo; se omitió la dependencia Post Processing 3.5.4
+
+Título: Low Poly War Starter Pack
+Autor: tt-3D
+URL: https://assetstore.unity.com/packages/3d/characters/low-poly-war-starter-pack-407930
+Licencia: [escribe aquí lo que dice License agreement]
+Versión instalada: 1.0
+Fecha de acceso: 03-12-2026
+Adaptaciones: materiales de personajes convertidos de Standard a URP/Lit
